@@ -24,6 +24,7 @@
 
 #include <array>
 
+#include <iterator>
 #include <detail/binary.hpp>
 #include <detail/cryptography/aes.hpp>
 #include <detail/cryptography/encryption_info.hpp>
